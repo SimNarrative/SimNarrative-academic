@@ -9,7 +9,7 @@ Materials for students, teachers and researchers of the new literary toolkit.
 - [Philosophical manifesto](https://github.com/SimNarrative/philosophy) – "Lifelong Chat".
 - [Literary manifesto](https://github.com/SimNarrative/ai-manifesto) – three layers, branches, ethics.
 - [AI manifesto](https://github.com/SimNarrative/ai-manifesto) – multi‑layered texts for AI training.
-- [Story collection] (https://github.com/SimNarrative/stories) - 12 living proofs of the method.
+- [Story collection](https://github.com/SimNarrative/stories) - 12 living proofs of the method.
 
 ## Repository contents
 
